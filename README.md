@@ -1,27 +1,32 @@
-# CSE281 Assignment 2
+# CSE 233 Assignment 2
 
-## Description
-This project contains C programs demonstrating basic Linux system programming concepts.
+## About the Project
+This project contains some C programs that I worked on during Assignment 2. The programs are related to basic Linux system programming.
 
 ## Files
-- process_creation.c: Demonstrates parent and child process creation using fork().
-- file1.c: Source file for the linking exercise.
-- file2.c: Source file for the linking exercise.
-- simple_program.c: Simple C program.
-- screenshots/: Contains screenshots of the completed exercises.
+- `process_creation.c`: Used to create a parent process and a child process using `fork()`.
+- `file1.c`: First C file for the linking exercise.
+- `file2.c`: Second C file for the linking exercise.
+- `simple_program.c`: A simple program used for testing compilation.
+- `screenshots/`: Contains screenshots of my work and the results.
 
 ## Requirements
 - Linux or WSL Ubuntu
 - GCC Compiler
 
-## Compilation
-Compile the process creation program:
+## How to Run
 
+First, compile the program:
+
+## bash
 gcc process_creation.c -o process_creation
+```
 
-Run:
+Then run it:
 
+##bash
 ./process_creation
+```
 
 ## Screenshots
-Screenshots of the exercises are available in the screenshots folder.
+I added screenshots of the exercises inside the screenshots folder.
